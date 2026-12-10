@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 春假多家庭旅遊評估企劃書 (Fremont 出發)</title>
+<style>
+  :root {
+    --primary: #1b4332;
+    --primary-light: #2d6a4f;
+    --accent: #d97706;
+    --bg: #f8fafc;
+    --card-bg: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 100%);
+    color: #fff;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.9rem;
+    letter-spacing: 0.5px;
+  }
+  header p {
+    margin: 0.25rem auto;
+    max-width: 780px;
+    color: #d8f3dc;
+    font-size: 0.98rem;
+  }
+  .badge-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+  .badge {
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+  }
+  .nav-bar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    padding: 0.65rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .nav-bar a {
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.88rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: 6px;
+    transition: background 0.15s;
+  }
+  .nav-bar a:hover {
+    background: #e6f4ea;
+  }
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem 4rem 1rem;
+  }
+  .section-title {
+    font-size: 1.4rem;
+    color: var(--primary);
+    border-left: 5px solid var(--primary);
+    padding-left: 0.75rem;
+    margin: 2.2rem 0 1rem 0;
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.75rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  }
+  .dest-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  .dest-header h2 {
+    margin: 0;
+    font-size: 1.35rem;
+    color: var(--primary);
+  }
+  .rating {
+    font-weight: 700;
+    color: var(--accent);
+    font-size: 1rem;
+  }
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 0.75rem;
+    background: #f1f5f9;
+    padding: 0.9rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.1rem;
+    font-size: 0.92rem;
+  }
+  .meta-item strong {
+    color: var(--primary);
+    display: block;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .hero-visual {
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 1.1rem;
+    border: 1px solid var(--border);
+    background: #0f172a;
+  }
+  .hero-visual svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .hero-caption {
+    background: #f8fafc;
+    color: var(--muted);
+    font-size: 0.85rem;
+    padding: 0.5rem 0.9rem;
+    border-top: 1px solid var(--border);
+  }
+  .two-col {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  .info-box {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem;
+  }
+  .info-box h4 {
+    margin: 0 0 0.5rem 0;
+    color: var(--primary-light);
+    font-size: 1rem;
+  }
+  .info-box ul {
+    margin: 0;
+    padding-left: 1.2rem;
+    font-size: 0.93rem;
+  }
+  .info-box li {
+    margin-bottom: 0.4rem;
+  }
+  .hotel-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 0.85rem;
+    margin-top: 0.6rem;
+  }
+  .hotel-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem;
+    background: #fff;
+  }
+  .hotel-card .price {
+    display: inline-block;
+    background: #fef3c7;
+    color: #92400e;
+    font-weight: 700;
+    font-size: 0.84rem;
+    padding: 0.15rem 0.55rem;
+    border-radius: 4px;
+    margin-top: 0.4rem;
+  }
+  .chain-box {
+    margin-top: 0.9rem;
+    background: #f0fdf4;
+    border: 1px dashed #86efac;
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+    font-size: 0.91rem;
+  }
+  .chain-box strong.title {
+    color: var(--primary);
+    display: block;
+    margin-bottom: 0.35rem;
+  }
+  .yt-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.6rem;
+  }
+  .yt-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .yt-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+  }
+  .yt-thumb-wrap {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #1e293b;
+    overflow: hidden;
+  }
+  .yt-thumb-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .yt-play-badge {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(15, 23, 42, 0.85);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+  }
+  .yt-body {
+    padding: 0.75rem 0.9rem;
+  }
+  .yt-title {
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: #0f172a;
+    margin-bottom: 0.25rem;
+  }
+  .yt-meta {
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .reddit-links {
+    margin-top: 0.65rem;
+    font-size: 0.9rem;
+  }
+  .reddit-links a {
+    color: #2563eb;
+    text-decoration: none;
+  }
+  .reddit-links a:hover {
+    text-decoration: underline;
+  }
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #fff;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 860px;
+    font-size: 0.89rem;
+  }
+  th, td {
+    padding: 0.72rem 0.8rem;
+    border-bottom: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--primary);
+    color: #fff;
+    font-weight: 600;
+  }
+  tr:nth-child(even) td {
+    background: #f8fafc;
+  }
+  .calc-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 1.1rem 1.25rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+  .calc-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    align-items: center;
+  }
+  .calc-controls button {
+    padding: 0.45rem 1rem;
+    border-radius: 6px;
+    border: 1px solid var(--primary);
+    background: #fff;
+    color: var(--primary);
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .calc-controls button.active {
+    background: var(--primary);
+    color: #fff;
+  }
+  .print-btn {
+    background: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: #fff !important;
+  }
+  .map-svg {
+    width: 100%;
+    max-width: 860px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #f0f9ff;
+  }
+  .note-text {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 0.6rem;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    padding: 2rem 1rem;
+    border-top: 1px solid var(--border);
+  }
+  @media print {
+    .nav-bar, .calc-controls { display: none; }
+    .card { break-inside: avoid; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>2027 春假多家庭旅遊評估企劃書</h1>
+  <p>出發地：California Fremont ｜ 區間：2027/03/12 – 03/21（精選 4–5 天 / 4 晚）</p>
+  <div class="badge-bar">
+    <span class="badge">👶 5 歲 &amp; 8 歲親子友好</span>
+    <span class="badge">☀️ 低海拔避開暴風雪</span>
+    <span class="badge">🏨 住旅館免露營重裝</span>
+    <span class="badge">💆 大人度假放鬆兼顧</span>
+    <span class="badge">⛽ 油資統一 $5.00 / gal</span>
+  </div>
+</header>
+
+<nav class="nav-bar">
+  <a href="#assumptions">計算基準</a>
+  <a href="#joshua">1. Joshua Tree</a>
+  <a href="#pinnacles">2. Pinnacles</a>
+  <a href="#saguaro">3. Saguaro</a>
+  <a href="#deathvalley">4. Death Valley</a>
+  <a href="#cabo">5. Los Cabos (墨西哥)</a>
+  <a href="#other-states">其他州評估說明</a>
+  <a href="#map">相對位置圖</a>
+  <a href="#comparison">預算與總比較表</a>
+</nav>
+
+<div class="container">
+
+  <!-- 一、統一計算基準 -->
+  <h2 id="assumptions" class="section-title">一、統一估算基準（油資、氣溫與家庭人數換算）</h2>
+  <div class="card">
+    <div class="two-col">
+      <div class="info-box">
+        <h4>⛽ 自駕油資統一公式（$5.00 / gal）</h4>
+        <ul>
+          <li><strong>統一油價基準</strong>：一律以約 <strong>$5.00 / 加侖</strong> 計算（跨州實際油價通常更低，保留緩衝空間）。</li>
+          <li><strong>車型油耗假設</strong>：家庭 SUV 綜合油耗約 <strong>25 MPG</strong>，即每英里油資固定為 <strong>$0.20</strong>（<code>$5 ÷ 25 = $0.20/mi</code>）。</li>
+          <li><strong>總里程計算</strong>：（Fremont 往返主幹道里程 ＋ 當地 4 天景點餐廳接駁約 120–150 英里）× <strong>$0.20</strong>。</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>👨‍👩‍👧‍👦 一家四口基準 vs. 一家三口換算</h4>
+        <ul>
+          <li><strong>標準基準（一家四口：2 大 2 小）</strong>：所有總預算皆以 <strong>5 天 4 夜（4 晚住宿）</strong>、1 間雙床房（2 Queen Beds）或家庭套房估算。</li>
+          <li><strong>若為一家三口（2 大 1 小）自駕方案</strong>：油資與房型不變，總預算約可減去 <strong>$170–$270</strong>（少 1 人餐飲與門票）。</li>
+          <li><strong>若為一家三口（2 大 1 小）搭機方案</strong>：少 1 張機票與 1 人餐飲，總預算約可減去 <strong>$370–$850</strong>（墨西哥全包式度假村按人頭計費，可省更多）。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 二、五大精選目的地深度評估 -->
+  <h2 id="joshua" class="section-title">二、五大精選目的地深度評估</h2>
+
+  <!-- 1. Joshua Tree -->
+  <div class="card">
+    <div class="dest-header">
+      <h2>1. Joshua Tree National Park（約書亞樹國家公園）</h2>
+      <span class="rating">綜合推薦度：★★★★★ (5.0 / 5)</span>
+    </div>
+    <div class="meta-grid">
+      <div class="meta-item"><strong>所在地點</strong>Twentynine Palms / Joshua Tree / Palm Springs, Southern California（南加州）</div>
+      <div class="meta-item"><strong>Fremont 出發交通</strong>自駕往返+當地約 1,050 mi（單程 7–7.5h）；或飛 PSP / ONT ＋租車（15–60m）</div>
+      <div class="meta-item"><strong>三月日夜平均氣溫</strong>白天均溫 66°F–74°F ｜ 夜晚均溫 42°F–47°F（乾燥晴朗、無暴風雪）</div>
+      <div class="meta-item"><strong>一家四口 4–5 天總預算</strong>自駕約 $2,160–$3,560 ｜ 搭機約 $3,100–$5,250</div>
+    </div>
+
+    <div class="hero-visual">
+      <svg viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="jtSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1e3a8a"/>
+            <stop offset="55%" stop-color="#f59e0b"/>
+            <stop offset="100%" stop-color="#fde68a"/>
+          </linearGradient>
+        </defs>
+        <rect width="900" height="260" fill="url(#jtSky)"/>
+        <circle cx="710" cy="95" r="36" fill="#fef3c7" opacity="0.9"/>
+        <polygon points="0,190 140,135 290,175 460,125 650,170 810,130 900,165 900,260 0,260" fill="#92400e" opacity="0.65"/>
+        <ellipse cx="210" cy="205" rx="95" ry="42" fill="#b45309"/>
+        <ellipse cx="185" cy="175" rx="58" ry="30" fill="#d97706"/>
+        <ellipse cx="245" cy="182" rx="45" ry="26" fill="#9a3412"/>
+        <ellipse cx="640" cy="210" rx="110" ry="40" fill="#9a3412"/>
+        <ellipse cx="615" cy="180" rx="55" ry="28" fill="#b45309"/>
+        <g stroke="#1c1917" stroke-width="6" stroke-linecap="round" fill="none">
+          <path d="M390,230 L390,145 M390,175 L365,155 L365,135 M390,165 L415,148 L415,128"/>
+          <path d="M510,235 L510,165 M510,190 L490,175 L490,158 M510,182 L530,168 L530,152"/>
+        </g>
+        <g fill="#15803d">
+          <circle cx="365" cy="132" r="11"/><circle cx="415" cy="125" r="11"/><circle cx="390" cy="140" r="12"/>
+          <circle cx="490" cy="155" r="9"/><circle cx="530" cy="149" r="9"/><circle cx="510" cy="160" r="10"/>
+        </g>
+        <rect x="0" y="218" width="900" height="42" fill="#78350f"/>
+        <text x="24" y="36" fill="#ffffff" font-size="18" font-weight="bold">JOSHUA TREE NATIONAL PARK · 南加州巨石與沙漠落日</text>
+        <text x="24" y="58" fill="#fef3c7" font-size="13">白天 66–74°F 乾燥溫暖 ｜ 距 Palm Springs 度假村滑水道車程 35–45 分鐘</text>
+      </svg>
+      <div class="hero-caption">三月通常乾燥晴朗、無暴風雪風險，巨石群與平坦仙人掌步道兼顧不同體力孩子，下午可回 Palm Springs 玩溫水泳池。</div>
+    </div>
+
+    <div class="two-col">
+      <div class="info-box">
+        <h4>🏊 三月設施可用性（滑水道 &amp; 泳池水溫）</h4>
+        <ul>
+          <li><strong>滑水道可用性</strong>：Palm Springs 度假村（如 Omni Rancho Las Palmas）的泳池與 Splashtopia 滑水道在三月<strong>通常正常開放且為溫水加熱（Heated）</strong>。</li>
+          <li><strong>最佳下水時段</strong>：中午至下午太陽出來（70°F+）時玩水較舒服；早上 10 點前或太陽下山後氣溫降至 50°F 左右會偏冷，建議集中於 <strong>11:30–16:00</strong> 戲水。</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>🌵 不攀岩也有超多玩法（替代活動清單）</h4>
+        <ul>
+          <li><strong>公園內平坦路線</strong>：<strong>Cholla Cactus Garden</strong>（平坦木棧道看泰迪熊仙人掌）、<strong>Barker Dam</strong>（約 1 英里平坦環線看水壩與岩畫）、<strong>Keys View</strong>（開車直達觀景台俯瞰山谷）、Junior Ranger 護林員徽章任務。</li>
+          <li><strong>周邊與大人娛樂</strong>：<strong>The Living Desert Zoo</strong>（餵長頸鹿、看小火車模型）、<strong>Palm Springs Aerial Tramway</strong>（旋轉高空纜車）、度假村 Spa、高爾夫與 El Paseo 逛街。</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>🏨 精選住宿選項（3 選 1 比較）</h4>
+    <div class="hotel-list">
+      <div class="hotel-card">
+        <strong>1. Omni Rancho Las Palmas Resort &amp; Spa</strong>（Rancho Mirage）<br>
+        擁有 Splashtopia 溫水戲水區、漂漂河與滑水道，小孩放電快，大人可享 Spa 與高爾夫。<br>
+        <span class="price">~$350–$520 / 晚</span>
+      </div>
+      <div class="hotel-card">
+        <strong>2. The Westin Rancho Mirage Golf Resort &amp; Spa</strong>（Rancho Mirage）<br>
+        設有 3 座溫水泳池與滑水道，房間寬敞，開車進公園入口約 35–45 分鐘。<br>
+        <span class="price">~$300–$480 / 晚</span>
+      </div>
+      <div class="hotel-card">
+        <strong>3. The Bungalows by Homestead Modern</strong>（Joshua Tree）<br>
+        緊鄰公園西口與小鎮商圈，獨立平房各有真實床位（免睡沙發床），夜晚出門即可看銀河。<br>
+        <span class="price">~$240–$360 / 晚</span>
+      </div>
+    </div>
+    <div class="chain-box">
+      <strong class="title">🏢 其他連鎖飯店（Chain Hotels）補充參考：</strong>
+      • <strong>Hyatt（凱悅）</strong>：Grand Hyatt Indian Wells Resort &amp; Villas（~$420–$620/晚，擁大型滑水道與漂漂河） / Hyatt Place Palm Springs（~$210–$310/晚，含早餐）<br>
+      • <strong>Marriott（萬豪）</strong>：JW Marriott Desert Springs Resort &amp; Spa（~$380–$560/晚，室內外游船與大泳池） / Fairfield Inn &amp; Suites Twentynine Palms（~$160–$230/晚，近公園北口含早餐）<br>
+      • <strong>Hilton（希爾頓）</strong>：La Quinta Resort &amp; Club, Curio Collection（~$360–$550/晚，41 座泳池） / Hampton Inn &amp; Suites Twentynine Palms（~$155–$225/晚，近北口含早餐）
+    </div>
+
+    <h4 style="margin-top:1.1rem;">🎬 YouTube 親子實測參考影片（點擊縮圖直接觀看）</h4>
+    <div class="yt-grid">
+      <a class="yt-card" href="https://www.youtube.com/watch?v=4zUr6A5F1Tw" target="_blank" rel="noopener">
+        <div class="yt-thumb-wrap">
+          <img src="https://i.ytimg.com/vi/4zUr6A5F1Tw/hqdefault.jpg" alt="6 Places to Explore in Joshua Tree National Park With Kids" loading="lazy">
+          <span class="yt-play-badge">▶ 06:45</span>
+        </div>
+        <div class="yt-body">
+          <div class="yt-title">6 Places to Explore in Joshua Tree National Park With Kids</div>
+          <div class="yt-meta">頻道：Califoreigners ｜ 約 16,300+ 次觀看</div>
+        </div>
+      </a>
+      <a class="yt-card" href="https://www.youtube.com/watch?v=7ipGXT-JBNM" target="_blank" rel="noopener">
+        <div class="yt-thumb-wrap">
+          <img src="https://i.ytimg.com/vi/7ipGXT-JBNM/hqdefault.jpg" alt="24 Hours in Joshua Tree National Park (Family Edition)" loading="lazy">
+          <span class="yt-play-badge">▶ 18:30</span>
+        </div>
+        <div class="yt-body">
+          <div class="yt-title">24 Hours in Joshua Tree National Park (Family Edition)</div>
+          <div class="yt-meta">頻道：Through My Lens ｜ 約 116,700+ 次觀看</div>
+        </div>
+      </a>
+    </div>
+    <div class="reddit-links">
+      💬 <strong>社群真實討論：</strong>
+      <a href="https://www.reddit.com/r/NationalPark/comments/1hwptgq/joshua_tree_or_redwood_for_midmarch_with_kids/" target="_blank" rel="noopener">Reddit: Joshua Tree or Redwood for mid-March with kids?</a> ｜
+      <a href="https://www.reddit.com/r/nationalparks/comments/1xbb6r7/joshua_tree_itinerary_feedback_appreciated/" target="_blank" rel="noopener">Reddit: Joshua Tree Itinerary (kids ages 7 and 5)</a>
+    </div>
+  </div>
+
+  <!-- 2. Pinnacles -->
+  <div id="pinnacles" class="card">
+    <div class="dest-header">
+      <h2>2. Pinnacles National Park（尖頂國家公園 ＋ Carmel / Monterey 中海岸）</h2>
+      <span class="rating">綜合推薦度：★★★★☆ (4.5 / 5)</span>
+    </div>
+    <div class="meta-grid">
+      <div class="meta-item"><strong>所在地點</strong>Paicines / Soledad，毗鄰 Carmel Valley &amp; Monterey（加州中海岸）</div>
+      <div class="meta-item"><strong>Fremont 出發交通</strong>純自駕免搭機！往返+當地約 300 mi（單程僅 1.5–2h，油資 ~$60）</div>
+      <div class="meta-item"><strong>三月日夜平均氣溫</strong>白天均溫 60°F–72°F ｜ 夜晚均溫 40°F–46°F（無暴風雪、野花盛開）</div>
+      <div class="meta-item"><strong>一家四口 4–5 天總預算</strong>一般中海岸飯店 ~$1,760–$2,800 ｜ 頂級莊園 ~$3,000–$5,110</div>
+    </div>
+
+    <div class="hero-visual">
+      <svg viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="pinSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0284c7"/>
+            <stop offset="100%" stop-color="#bae6fd"/>
+          </linearGradient>
+        </defs>
+        <rect width="900" height="260" fill="url(#pinSky)"/>
+        <polygon points="0,200 180,120 380,185 580,115 780,175 900,140 900,260 0,260" fill="#15803d"/>
+        <polygon points="270,185 310,68 345,185" fill="#57534e"/>
+        <polygon points="325,185 365,52 405,185" fill="#44403c"/>
+        <polygon points="385,185 420,82 455,185" fill="#78716c"/>
+        <polygon points="440,185 470,95 500,185" fill="#57534e"/>
+        <path d="M0,195 Q250,150 500,195 T900,185 L900,260 L0,260 Z" fill="#22c55e"/>
+        <g fill="#f97316">
+          <circle cx="120" cy="215" r="4"/><circle cx="145" cy="225" r="4"/><circle cx="210" cy="210" r="4"/>
+          <circle cx="560" cy="220" r="4"/><circle cx="620" cy="212" r="4"/><circle cx="740" cy="222" r="4"/>
+        </g>
+        <g fill="#7c3aed">
+          <circle cx="170" cy="222" r="4"/><circle cx="590" cy="228" r="4"/><circle cx="710" cy="215" r="4"/>
+        </g>
+        <text x="24" y="36" fill="#ffffff" font-size="18" font-weight="bold">PINNACLES NATIONAL PARK · 加州中海岸火山岩峰與春季野花</text>
+        <text x="24" y="58" fill="#e0f2fe" font-size="13">距 Fremont 僅 1.5–2 小時車程 ｜ 搭配 Carmel Valley 莊園與 Monterey 水族館</text>
+      </svg>
+      <div class="hero-caption">離家最近、零長途駕駛與轉機壓力；公園玩 1–1.5 天後，其餘天數可輕鬆享受 Carmel 與 Monterey 海岸度假。</div>
+    </div>
+
+    <div class="two-col">
+      <div class="info-box">
+        <h4>🏊 三月設施可用性（海邊 vs. 內陸莊園泳池）</h4>
+        <ul>
+          <li><strong>泳池與戲水狀況</strong>：Monterey 海邊 3 月海風偏涼，通常不適合下海游泳；但 Carmel Valley 內陸避風且較暖，莊園飯店配備<strong>恆溫加熱泳池與熱水按摩池（Hot Tub）</strong>，午後曬太陽下水沒問題。</li>
+          <li><strong>天氣彈性</strong>：三月山谷野花盛開，偶有春季陣雨；因距 Fremont 極近，出發前看預報隨時能微調順序。</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>🦇 不走黑漆漆洞穴也有超多玩法（替代活動清單）</h4>
+        <ul>
+          <li><strong>公園內平緩路線</strong>：若孩子不敢進 Bear Gulch 洞穴，可走東口 <strong>Bench Trail</strong> 或西口 <strong>Prewett Point Trail</strong> 看火山岩尖峰，並用望遠鏡尋找翼展近 3 公尺的<strong>加州神鷲（California Condor）</strong>。</li>
+          <li><strong>周邊與大人娛樂</strong>：<strong>Monterey Bay Aquarium</strong>（世界級水族館看海獺與水母）、<strong>17-Mile Drive</strong> 海景公路與海灘玩沙、<strong>Carmel-by-the-Sea</strong> 童話小鎮品酒與大人 Spa。</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>🏨 精選住宿選項（3 選 1 比較）</h4>
+    <div class="hotel-list">
+      <div class="hotel-card">
+        <strong>1. Carmel Valley Ranch</strong>（Carmel Valley）<br>
+        全套房含壁爐、多座恆溫泳池、養蜂體驗與親子自然活動，大人享高爾夫與 Spa，多家庭聚會首選。<br>
+        <span class="price">~$600–$950 / 晚</span>
+      </div>
+      <div class="hotel-card">
+        <strong>2. Monterey Plaza Hotel &amp; Spa</strong>（Monterey）<br>
+        正面海灣，步行可達水族館與罐頭廠街，大人享海景 Spa、小孩在海邊看海獅海獺。<br>
+        <span class="price">~$380–$580 / 晚</span>
+      </div>
+      <div class="hotel-card">
+        <strong>3. Fairfield Inn &amp; Suites Hollister</strong>（Hollister）<br>
+        距公園東口約 35 分鐘，含免費早餐與寬敞家庭套房，性價比高。<br>
+        <span class="price">~$170–$250 / 晚</span>
+      </div>
+    </div>
+    <div class="chain-box">
+      <strong class="title">🏢 其他連鎖飯店（Chain Hotels）補充參考：</strong>
+      • <strong>Hyatt（凱悅）</strong>：Hyatt Regency Monterey Hotel and Spa（~$290–$450/晚，大型度假村＋泳池＋高爾夫球場）<br>
+      • <strong>Marriott（萬豪）</strong>：Monterey Marriott（~$300–$460/晚，漁人碼頭旁海景） / Residence Inn Salinas Monterey（~$185–$260/晚，附廚房套房含早餐）<br>
+      • <strong>Hilton（希爾頓）</strong>：Embassy Suites by Hilton Monterey Bay Seaside（~$260–$400/晚，兩房式套房＋免費現做早餐＋室內溫水泳池）
+    </div>
+
+    <h4 style="margin-top:1.1rem;">🎬 YouTube 親子實測參考影片（點擊縮圖直接觀看）</h4>
+    <div class="yt-grid">
+      <a class="yt-card" href="https://www.youtube.com/watch?v=JjJY0TCMkJo" target="_blank" rel="noopener">
+        <div class="yt-thumb-wrap">
+          <img src="https://i.ytimg.com/vi/JjJY0TCMkJo/hqdefault.jpg" alt="Pinnacles National Park Complete Guide" loading="lazy">
+          <span class="yt-play-badge">▶ 27:52</span>
+        </div>
+        <div class="yt-body">
+          <div class="yt-title">Pinnacles National Park Complete Guide: Caves + Trails</div>
+          <div class="yt-meta">頻道：California Through My Lens ｜ 約 405,800+ 次觀看</div>
+        </div>
+      </a>
+      <a class="yt-card" href="https://www.youtube.com/watch?v=iR5pbyCgX5k" target="_blank" rel="noopener">
+        <div class="yt-thumb-wrap">
+          <img src="https://i.ytimg.com/vi/iR5pbyCgX5k/hqdefault.jpg" alt="Pitch Dark Cave Hikes with Kids in Pinnacles National Park" loading="lazy">
+          <span class="yt-play-badge">▶ 09:15</span>
+        </div>
+        <div class="yt-body">
+          <div class="yt-title">Cave Hikes with Kids in Pinnacles: Balconies &amp; Bear Gulch</div>
+          <div class="yt-meta">頻道：VentureFull ｜ 約 5,700+ 次觀看</div>
+        </div>
+      </a>
+    </div>
+    <div class="reddit-links">
+      💬 <strong>社群真實討論：</strong>
+      <a href="https://www.reddit.com/r/NationalPark/comments/1rzut1m/pinnacles_np_in_early_march/" target="_blank" rel="noopener">Reddit: Pinnacles NP in early March（野花與停車提醒）</a> ｜
+      <a href="https://www.reddit.com/r/NationalPark/comments/1ixvfue/channel_islands_and_pinnacles_in_march/" target="_blank" rel="noopener">Reddit: Pinnacles in March (kids ages 4 and 7)</a>
+    </div>
+  </div>
+
+  <!-- 3. Saguaro -->
+  <div id="saguaro" class="card">
+    <div class="dest-header">
+      <h2>3. Saguaro National Park（巨人柱國家公園 · Tucson）</h2>
+      <span class="rating">綜合推薦度：★★★★☆ (4.0 / 5)</span>
+    </div>
+    <div class="meta-grid">
+      <div class="meta-item"><strong>所在地點</strong>Tucson（東區 Rincon Mountain &amp; 西區 Tucson Mountain）, Southern Arizona</div>
+      <div class="meta-item"><strong>Fremont 出發交通</strong>建議搭機＋租車：SFO 飛 TUS（多為轉機 1 次，3.5–5h）＋當地接駁 ~150 mi</div>
+      <div class="meta-item"><strong>三月日夜平均氣溫</strong>白天均溫 72°F–79°F ｜ 夜晚均溫 46°F–50°F（陽光普照、最溫暖穩定）</div>
+      <div class="meta-item"><strong>一家四口 4–5 天總預算</strong>約 $2,980–$5,380（含 4 張機票、租車與 4 晚度假村）</div>
+    </div>
+
+    <div class="hero-visual">
+      <svg viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sagSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#c2410c"/>
+            <stop offset="60%" stop-color="#fb923c"/>
+            <stop offset="100%" stop-color="#fef08a"/>
+          </linearGradient>
+        </defs>
+        <rect width="900" height="260" fill="url(#sagSky)"/>
+        <polygon points="0,195 160,145 340,180 540,135 740,175 900,145 900,260 0,260" fill="#7c2d12" opacity="0.6"/>
+        <g stroke="#14532d" stroke-width="14" stroke-linecap="round" fill="none">
+          <path d="M230,240 L230,85 M230,155 L195,155 L195,112 M230,135 L265,135 L265,98"/>
+          <path d="M580,240 L580,95 M580,165 L548,165 L548,125 M580,145 L612,145 L612,110"/>
+          <path d="M740,240 L740,120 M740,175 L715,175 L715,142"/>
+        </g>
+        <rect x="0" y="218" width="900" height="42" fill="#713f12"/>
+        <text x="24" y="36" fill="#ffffff" font-size="18" font-weight="bold">SAGUARO NATIONAL PARK · 亞利桑那巨型仙人掌森林</text>
+        <text x="24" y="58" fill="#fef3c7" font-size="13">白天接近 80°F 陽光最穩定 ｜ 全天最適合穿泳衣下水玩度假村泳池</text>
+      </svg>
+      <div class="hero-caption">三月的 Tucson 很少受冷鋒與暴風雪影響，白天穿短袖即可，比人高好幾倍的巨型仙人掌極具震撼感。</div>
+    </div>
+
+    <div class="two-col">
+      <div class="info-box">
+        <h4>🏊 三月設施可用性（全天最適合玩水）</h4>
+        <ul>
+          <li><strong>泳池可用性</strong>：白天平均 72°F–79°F 且陽光充足，是四個美國選項中<strong>最能穩定穿泳衣下水玩泳池</strong>的地方，大型度假村泳池通常皆有溫水加熱。</li>
+          <li><strong>衣物準備</strong>：白天短袖＋防曬帽，傍晚加件薄長袖即可。</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>🛩️ 不想一直健行看仙人掌也有超多玩法（替代清單）</h4>
+        <ul>
+          <li><strong>公園內開車輕鬆逛</strong>：直接開 <strong>Bajada Loop Drive</strong>（西區）或 <strong>Cactus Forest Loop Drive</strong>（東區）景觀環線，隨時停車拍照、走 15 分鐘平坦步道看原住民岩畫。</li>
+          <li><strong>周邊與大人娛樂</strong>：<strong>Arizona-Sonora Desert Museum</strong>（戶外動物園＋植物園＋猛禽飛行秀）、<strong>Pima Air &amp; Space Museum</strong>（超大型航空博物館看數百架真實飛機）、<strong>Sabino Canyon</strong>（搭電動遊園車進峽谷），大人可享度假村 Spa 與高爾夫。</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>🏨 精選住宿選項（3 選 1 比較）</h4>
+    <div class="hotel-list">
+      <div class="hotel-card">
+        <strong>1. Omni Tucson National Resort &amp; Spa</strong>（Tucson 西北）<br>
+        腹地寬廣，設兩座溫水泳池、三間餐廳與完整 Spa，距公園西區順暢。<br>
+        <span class="price">~$280–$460 / 晚</span>
+      </div>
+      <div class="hotel-card">
+        <strong>2. Westward Look Wyndham Grand Resort &amp; Spa</strong>（Tucson 北側）<br>
+        開闊沙漠山景、多座泳池與寬敞家庭房，離市區美食近。<br>
+        <span class="price">~$220–$360 / 晚</span>
+      </div>
+      <div class="hotel-card">
+        <strong>3. Embassy Suites by Hilton Tucson East</strong>（Tucson 東側）<br>
+        緊鄰公園東區，全館兩房式套房＋免費現做早餐＋傍晚招待點心。<br>
+        <span class="price">~$180–$270 / 晚</span>
+      </div>
+    </div>
+    <div class="chain-box">
+      <strong class="title">🏢 其他連鎖飯店（Chain Hotels）補充參考：</strong>
+      • <strong>Hyatt（凱悅）</strong>：Hyatt Place Tucson-Central（~$155–$220/晚，含早餐與泳池）<br>
+      • <strong>Marriott（萬豪）</strong>：JW Marriott Tucson Starr Pass Resort &amp; Spa（~$340–$520/晚，滑水道、漂漂河與沙漠山景，離西區極近）<br>
+      • <strong>Hilton（希爾頓）</strong>：Hilton Tucson El Conquistador Golf &amp; Tennis Resort（~$270–$420/晚，143 英尺滑水道與多座泳池）
+    </div>
+
+    <h4 style="margin-top:1.1rem;">🎬 YouTube 親子實測參考影片（點擊縮圖直接觀看）</h4>
+    <div class="yt-grid">
+      <a class="yt-card" href="https://www.youtube.com/watch?v=cM7WhH2zTlI" target="_blank" rel="noopener">
+        <div class="yt-thumb-wrap">
+          <img src="https://i.ytimg.com/vi/cM7WhH2zTlI/hqdefault.jpg" alt="Saguaro National Park West with Kids" loading="lazy">
+          <span class="yt-play-badge">▶ 02:59</span>
+        </div>
+        <div class="yt-body">
+          <div class="yt-title">Saguaro National Park West with Kids: Bajada Loop &amp; Easy Trails</div>
+          <div class="yt-meta">頻道：VentureFull ｜ 約 870+ 次觀看</div>
+        </div>
+      </a>
+      <a class="yt-card" href="https://www.youtube.com/watch?v=av8P7hd2n4k" target="_blank" rel="noopener">
+        <div class="yt-thumb-wrap">
+          <img src="https://i.ytimg.com/vi/av8P7hd2n4k/hqdefault.jpg" alt="Saguaro National Park 3-Minute Guide" loading="lazy">
+          <span class="yt-play-badge">▶ 03:26</span>
+        </div>
+        <div class="yt-body">
+          <div class="yt-title">Saguaro National Park, Arizona | Things to Do &amp; Easy Hikes</div>
+          <div class="yt-meta">頻道：Just Go Travel Studios ｜ 約 890+ 次觀看</div>
+        </div>
+      </a>
+    </div>
+    <div class="reddit-links">
+      💬 <strong>社群真實討論：</strong>
+      <a href="https://www.reddit.com/r/NationalPark/comments/rz8aqw/saguaro_np_reommendations/" target="_blank" rel="noopener">Reddit: Saguaro NP recommendations (kids ages 4 to 10)</a> ｜
+      <a href="https://www.reddit.com/r/nationalparks/comments/163nf9g/what_national_park_should_i_visit_in_march/" target="_blank" rel="noopener">Reddit: March National Parks（亞利桑那溫暖 vs. 猶他積雪實測）</a>
+    </div>
+  </div>
+
+  <!-- 4. Death Valley -->
+  <div id="deathvalley" class="card">
+    <div class="dest-header">
+      <h2>4. Death Valley National Park（死亡谷國家公園）</h2>
+      <span class="rating">綜合推薦度：★★★☆☆ (3.5 / 5)</span>
+    </div>
+    <div class="meta-grid">
+      <div class="meta-item"><strong>所在地點</strong>Furnace Creek / Stovepipe Wells, Eastern California（加州東部盆地）</div>
+      <div class="meta-item"><strong>Fremont 出發交通</strong>純自駕（走南線 Bakersfield 進園避雪）：往返+當地約 1,100 mi（單程 7.5–8h，油資 ~$220）</div>
+      <div class="meta-item"><strong>三月日夜平均氣溫</strong>白天均溫 75°F–85°F ｜ 夜晚均溫 48°F–55°F（低於海平面、黃金旅遊季）</div>
+      <div class="meta-item"><strong>一家四口 4–5 天總預算</strong>約 $2,170–$3,970（含油資與園內綠洲住宿 4 晚）</div>
+    </div>
+
+    <div class="hero-visual">
+      <svg viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="dvSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#3b82f6"/>
+            <stop offset="100%" stop-color="#fde68a"/>
+          </linearGradient>
+        </defs>
+        <rect width="900" height="260" fill="url(#dvSky)"/>
+        <polygon points="0,155 150,105 330,145 520,98 710,140 900,110 900,260 0,260" fill="#a855f7" opacity="0.35"/>
+        <path d="M0,195 Q220,135 450,190 T900,175 L900,260 L0,260 Z" fill="#f59e0b"/>
+        <path d="M0,215 Q300,165 600,210 T900,200 L900,260 L0,260 Z" fill="#d97706"/>
+        <text x="24" y="36" fill="#ffffff" font-size="18" font-weight="bold">DEATH VALLEY NATIONAL PARK · 黃金沙丘與北美最低鹽灘</text>
+        <text x="24" y="58" fill="#fef3c7" font-size="13">三月白天 75–85°F 全年最舒適 ｜ 園內終年 87°F 天然泉水溫水泳池</text>
+      </svg>
+      <div class="hero-caption">外星地貌震撼度高，幾乎所有景點都是開車下車即達；但周邊沒有大型購物商圈，適合純粹放空與自然探險。</div>
+    </div>
+
+    <div class="two-col">
+      <div class="info-box">
+        <h4>🏊 三月設施可用性（天然泉水溫水池）</h4>
+        <ul>
+          <li><strong>泳池可用性</strong>：Furnace Creek 兩間園內飯店皆擁有引自天然地下泉水的<strong>終年 85°F–87°F 溫水泳池</strong>，配合白天 80°F 氣溫，下水游泳非常舒服。</li>
+          <li><strong>路線與加油提醒</strong>：三月務必走南線 Bakersfield 進園（避開高山雪封隘口）；進園前加滿油（園內油價常達 $6–$7/gal）。</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>🏜️ 全部都是下車即達奇觀（免長步道玩法）</h4>
+        <ul>
+          <li><strong>親子必玩亮點</strong>：<strong>Mesquite Flat Sand Dunes</strong>（在純淨沙丘滑沙、赤腳奔跑）、<strong>Badwater Basin</strong>（走進北美最低點白色鹽灘）、<strong>Artist's Palette</strong>（開車經過七彩山丘）、<strong>Zabriskie Point</strong>（下車走 2 分鐘看星際大戰取景地），以及園內騎馬與老式冰淇淋店。</li>
+          <li><strong>大人娛樂</strong>：天然泉水泳池放空、全球海拔最低高爾夫球場、無光害星空銀河觀測。</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>🏨 精選住宿選項（2 選 1 比較，園內核心選擇集中）</h4>
+    <div class="hotel-list">
+      <div class="hotel-card">
+        <strong>1. The Inn at Death Valley</strong>（Furnace Creek 園內核心）<br>
+        終年約 87°F 天然泉水泳池、棕櫚花園與精緻餐廳，沙漠綠洲精品度假體驗。<br>
+        <span class="price">~$420–$650 / 晚</span>
+      </div>
+      <div class="hotel-card">
+        <strong>2. The Ranch at Death Valley</strong>（Furnace Creek 園內核心）<br>
+        同享大型泉水泳池、運動場、冰淇淋店與多間家庭餐廳，走出房門就是草皮，親子氛圍輕鬆。<br>
+        <span class="price">~$260–$400 / 晚</span>
+      </div>
+    </div>
+    <div class="chain-box">
+      <strong class="title">🏢 其他連鎖飯店（Chain Hotels）補充參考：</strong>
+      • <strong>Hyatt / Marriott / Hilton 狀態說明</strong>：死亡谷國家公園園內及周邊 1 小時車程門戶小鎮（如 Beatty、Pahrump）<strong>皆無 Hyatt、Marriott 或 Hilton 旗下飯店</strong>；若一定要累積這三家點數，最近需住到約 2 小時車程外的 <strong>Las Vegas 西側</strong>（如 Red Rock 區域的 Hampton Inn / Marriott），不建議每天來回拉車 4 小時。
+    </div>
+
+    <h4 style="margin-top:1.1rem;">🎬 YouTube 親子實測參考影片（點擊縮圖直接觀看）</h4>
+    <div class="yt-grid">
+      <a class="yt-card" href="https://www.youtube.com/watch?v=_a0qSxleLOk" target="_blank" rel="noopener">
+        <div class="yt-thumb-wrap">
+          <img src="https://i.ytimg.com/vi/_a0qSxleLOk/hqdefault.jpg" alt="Death Valley Best Places with Kids" loading="lazy">
+          <span class="yt-play-badge">▶ 13:16</span>
+        </div>
+        <div class="yt-body">
+          <div class="yt-title">DEATH VALLEY National Park - BEST PLACES with Kids &amp; Families</div>
+          <div class="yt-meta">頻道：Little Big Wanders ｜ 約 2,800+ 次觀看</div>
+        </div>
+      </a>
+      <a class="yt-card" href="https://www.youtube.com/watch?v=o0c5IpHG0Ks" target="_blank" rel="noopener">
+        <div class="yt-thumb-wrap">
+          <img src="https://i.ytimg.com/vi/o0c5IpHG0Ks/hqdefault.jpg" alt="Death Valley With Kids 10 Easy Places" loading="lazy">
+          <span class="yt-play-badge">▶ 08:08</span>
+        </div>
+        <div class="yt-body">
+          <div class="yt-title">Death Valley With Kids: 10 Easy Places To Explore</div>
+          <div class="yt-meta">頻道：Califoreigners ｜ 約 2,700+ 次觀看</div>
+        </div>
+      </a>
+    </div>
+    <div class="reddit-links">
+      💬 <strong>社群真實討論：</strong>
+      <a href="https://www.reddit.com/r/DeathValleyNP/comments/1q4c4qt/death_valley_my_experience_with_kids_8_and_11/" target="_blank" rel="noopener">Reddit: Death Valley experience with kids (8 and 11)</a> ｜
+      <a href="https://www.reddit.com/r/DeathValleyNP/comments/1p1alp8/suggestions_for_visit_with_kid_in_the_next_few/" target="_blank" rel="noopener">Reddit: Suggestions for visit with kid（沙丘與冰淇淋店推薦）</a>
+    </div>
+  </div>
+
+  <!-- 5. Los Cabos Mexico -->
+  <div id="cabo" class="card">
+    <div class="dest-header">
+      <h2>5. 延伸選項：Los Cabos, Mexico（墨西哥卡波聖盧卡斯 · 全包式海島度假）</h2>
+      <span class="rating">綜合推薦度：★★★★☆ (4.5 / 5，純放空海島型)</span>
+    </div>
+    <div class="meta-grid">
+      <div class="meta-item"><strong>所在地點</strong>San José del Cabo / Cabo San Lucas, Baja California Sur, Mexico</div>
+      <div class="meta-item"><strong>Fremont 出發交通</strong>SFO 直飛 SJD 僅約 3 小時 15 分鐘（免租車，預約飯店專車接送）</div>
+      <div class="meta-item"><strong>三月日夜平均氣溫</strong>白天均溫 78°F–82°F ｜ 夜晚均溫 60°F–65°F（乾爽晴朗無雨）</div>
+      <div class="meta-item"><strong>一家四口 4–5 天總預算</strong>約 $4,070–$6,730（含 4 張直飛機票＋全包式度假村三餐酒水）</div>
+    </div>
+
+    <div class="hero-visual">
+      <svg viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="caboSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0369a1"/>
+            <stop offset="100%" stop-color="#7dd3fc"/>
+          </linearGradient>
+        </defs>
+        <rect width="900" height="260" fill="url(#caboSky)"/>
+        <rect x="0" y="145" width="900" height="75" fill="#0d9488"/>
+        <polygon points="560,165 620,85 685,115 735,95 795,165" fill="#d97706"/>
+        <path d="M675,165 Q692,125 710,165 Z" fill="#0369a1"/>
+        <rect x="0" y="205" width="900" height="55" fill="#fde68a"/>
+        <rect x="40" y="190" width="420" height="32" rx="6" fill="#38bdf8" stroke="#ffffff" stroke-width="3"/>
+        <text x="24" y="36" fill="#ffffff" font-size="18" font-weight="bold">LOS CABOS, MEXICO · 直飛 3.25 小時全包式親子海島</text>
+        <text x="24" y="58" fill="#e0f2fe" font-size="13">三月賞鯨季尾聲 ＋ 溫水無邊際泳池 ＋ Kids Club 解放大人雙手</text>
+      </svg>
+      <div class="hero-caption">雖然不是國家公園健行，但直飛時間比開車去南加還短，全包式吃喝與 Kids Club 最能讓多家庭大人徹底放鬆。</div>
+    </div>
+
+    <div class="two-col">
+      <div class="info-box">
+        <h4>🏊 三月設施可用性（海島氣候全天可玩水）</h4>
+        <ul>
+          <li><strong>泳池與海灘狀況</strong>：三月白天 78°F–82°F，全天適合泳池戲水；部分面向太平洋側海灘浪較大（不建議下海游泳），建議挑選位於海灣側或大型泳池水上樂園豐富的度假村。</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>🐋 小孩與大人完整玩法（自然＋全包放空）</h4>
+        <ul>
+          <li><strong>自然生態體驗</strong>：搭乘玻璃底船出海看 <strong>El Arco 海上拱門與海獅群</strong>、三月<strong>賞鯨季</strong>近距離看座頭鯨躍出水面、Santa Maria 海灣平靜水域浮潛看熱帶魚。</li>
+          <li><strong>大人放鬆娛樂</strong>：全包式多國主題餐廳免煩惱每餐吃什麼、兒童水上樂園與 Kids Club 托育活動、海景 Spa。</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>🏨 精選住宿選項（3 選 1 比較，皆為全包式 All-Inclusive）</h4>
+    <div class="hotel-list">
+      <div class="hotel-card">
+        <strong>1. Hyatt Ziva Los Cabos</strong>（San José del Cabo）<br>
+        多家庭親子首選全包式度假村，設兒童水上樂園、7 間餐廳與 Kids Club。<br>
+        <span class="price">~$600–$850 / 晚（含四口三餐）</span>
+      </div>
+      <div class="hotel-card">
+        <strong>2. Garza Blanca Resort &amp; Spa Los Cabos</strong>（旅遊走廊）<br>
+        頂級奢華全包式套房，餐飲水準高，擁多座無邊際泳池與親子活動。<br>
+        <span class="price">~$750–$1,100 / 晚（含四口三餐）</span>
+      </div>
+      <div class="hotel-card">
+        <strong>3. Dreams Los Cabos Suites Golf Resort &amp; Spa</strong>（旅遊走廊）<br>
+        全套房設計，家庭空間寬敞，海景泳池與兒童俱樂部設施完善。<br>
+        <span class="price">~$550–$780 / 晚（含四口三餐）</span>
+      </div>
+    </div>
+    <div class="chain-box">
+      <strong class="title">🏢 其他連鎖飯店（Chain Hotels）補充參考：</strong>
+      • <strong>Hyatt（凱悅）</strong>：Hyatt Ziva Los Cabos（~$600–$850/晚，全包式親子旗艦）<br>
+      • <strong>Marriott（萬豪）</strong>：JW Marriott Los Cabos Beach Resort &amp; Spa（~$420–$650/晚，非全包式精品度假） / Hacienda del Mar Los Cabos, Autograph Collection（~$480–$720/晚，全包/半包可選）<br>
+      • <strong>Hilton（希爾頓）</strong>：Hilton Los Cabos Beach &amp; Golf Resort（~$450–$700/晚，擁有少見可安全下水游泳的海灣沙灘）
+    </div>
+
+    <h4 style="margin-top:1.1rem;">🎬 YouTube 親子實測參考影片（點擊縮圖直接觀看）</h4>
+    <div class="yt-grid">
+      <a class="yt-card" href="https://www.youtube.com/watch?v=4H4Ydv4YS60" target="_blank" rel="noopener">
+        <div class="yt-thumb-wrap">
+          <img src="https://i.ytimg.com/vi/4H4Ydv4YS60/hqdefault.jpg" alt="Los Cabos Family Friendly Resort Hyatt Ziva" loading="lazy">
+          <span class="yt-play-badge">▶ 03:03</span>
+        </div>
+        <div class="yt-body">
+          <div class="yt-title">Los Cabos Family Friendly Resort: Hyatt Ziva Los Cabos</div>
+          <div class="yt-meta">頻道：Kelley Ferro ｜ 約 28,300+ 次觀看</div>
+        </div>
+      </a>
+      <a class="yt-card" href="https://www.youtube.com/watch?v=LTRBC4H4Fhc" target="_blank" rel="noopener">
+        <div class="yt-thumb-wrap">
+          <img src="https://i.ytimg.com/vi/LTRBC4H4Fhc/hqdefault.jpg" alt="Why Hyatt Ziva Los Cabos Is Popular" loading="lazy">
+          <span class="yt-play-badge">▶ 19:00</span>
+        </div>
+        <div class="yt-body">
+          <div class="yt-title">Inside Hyatt Ziva Los Cabos: Rooms, Pools &amp; Restaurants</div>
+          <div class="yt-meta">頻道：Coolist ｜ 約 240,400+ 次觀看</div>
+        </div>
+      </a>
+    </div>
+    <div class="reddit-links">
+      💬 <strong>社群真實討論：</strong>
+      <a href="https://www.reddit.com/r/AllInclusiveResorts/comments/1rib9fv/cabo_resort_recommendations_with_kids/" target="_blank" rel="noopener">Reddit: Cabo resort recommendations with kids (ages 8 and 5)</a>
+    </div>
+  </div>
+
+  <!-- 補充：其他州評估說明（Utah / New Mexico / Texas） -->
+  <h2 id="other-states" class="section-title">三、其他曾考慮州別不列入主力之原因說明</h2>
+  <div class="card">
+    <div class="two-col">
+      <div class="info-box">
+        <h4>🏔️ Utah（Zion 錫安）&amp; Arizona 高海拔（大峽谷南緣）</h4>
+        <ul>
+          <li><strong>三月氣候風險</strong>：高海拔（6,000–7,000 ft 以上）在三月中旬仍可能遇上春季暴風雪、路面結冰與清晨零下低溫，Zion 的經典涉水路線（The Narrows）也常因融雪水溫過低或水位高而受限，不符合「避開極端天氣與免重裝備」的首要條件。</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h4>🏜️ New Mexico（白沙國家公園）&amp; Texas（Big Bend 大彎曲）</h4>
+        <ul>
+          <li><strong>交通轉折過長</strong>：White Sands 需轉機飛 El Paso 再開車 1.5 小時且周邊大型度假村較少；Big Bend 則需轉機半天外加 4 小時荒漠車程，對 4–5 天及 5 歲、8 歲孩子而言拉車比例過高。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 四、相對地理位置示意圖 -->
+  <h2 id="map" class="section-title">四、從 Fremont 出發之相對地理位置與路線示意圖</h2>
+  <div class="card">
+    <svg class="map-svg" viewBox="0 0 860 360" xmlns="http://www.w3.org/2000/svg">
+      <rect width="860" height="360" fill="#e0f2fe"/>
+      <polygon points="150,0 860,0 860,360 360,360 280,260 210,190 160,120" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+      <line x1="330" y1="60" x2="470" y2="210" stroke="#94a3b8" stroke-dasharray="5,5" stroke-width="1.5"/>
+      <line x1="470" y1="210" x2="470" y2="290" stroke="#94a3b8" stroke-dasharray="5,5" stroke-width="1.5"/>
+      <line x1="290" y1="275" x2="640" y2="295" stroke="#64748b" stroke-width="2"/>
+      <text x="520" y="285" fill="#64748b" font-size="11" font-weight="bold">USA / MEXICO 國界</text>
+
+      <!-- Routes -->
+      <line x1="185" y1="115" x2="215" y2="155" stroke="#16a34a" stroke-width="3"/>
+      <line x1="185" y1="115" x2="365" y2="175" stroke="#d97706" stroke-width="3"/>
+      <line x1="185" y1="115" x2="355" y2="235" stroke="#1b4332" stroke-width="3.5"/>
+      <line x1="185" y1="115" x2="545" y2="255" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6,4"/>
+      <line x1="185" y1="115" x2="430" y2="335" stroke="#9333ea" stroke-width="2.5" stroke-dasharray="6,4"/>
+
+      <!-- Origin -->
+      <circle cx="185" cy="115" r="9" fill="#dc2626" stroke="#fff" stroke-width="2.5"/>
+      <rect x="45" y="92" width="130" height="36" rx="6" fill="#dc2626"/>
+      <text x="55" y="114" fill="#fff" font-size="12" font-weight="bold">出發：Fremont, CA</text>
+
+      <!-- Pin 2 -->
+      <circle cx="215" cy="155" r="7" fill="#16a34a" stroke="#fff" stroke-width="2"/>
+      <rect x="35" y="148" width="170" height="40" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+      <text x="43" y="165" fill="#16a34a" font-size="11" font-weight="bold">2. Pinnacles / Carmel</text>
+      <text x="43" y="180" fill="#334155" font-size="10">自駕 1.5–2h ｜ 油資 ~$60</text>
+
+      <!-- Pin 4 -->
+      <circle cx="365" cy="175" r="7" fill="#d97706" stroke="#fff" stroke-width="2"/>
+      <rect x="378" y="150" width="185" height="40" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+      <text x="386" y="167" fill="#b45309" font-size="11" font-weight="bold">4. Death Valley NP</text>
+      <text x="386" y="182" fill="#334155" font-size="10">南線自駕 7.5–8h ｜ 油資 ~$220</text>
+
+      <!-- Pin 1 -->
+      <circle cx="355" cy="235" r="8" fill="#1b4332" stroke="#fff" stroke-width="2"/>
+      <rect x="155" y="218" width="190" height="42" rx="6" fill="#1b4332"/>
+      <text x="163" y="236" fill="#ffffff" font-size="11" font-weight="bold">1. Joshua Tree / Palm Springs</text>
+      <text x="163" y="251" fill="#d8f3dc" font-size="10">自駕 7–7.5h ($210) 或飛 PSP</text>
+
+      <!-- Pin 3 -->
+      <circle cx="545" cy="255" r="7" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+      <rect x="558" y="232" width="195" height="40" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+      <text x="566" y="249" fill="#1d4ed8" font-size="11" font-weight="bold">3. Saguaro NP (Tucson, AZ)</text>
+      <text x="566" y="264" fill="#334155" font-size="10">飛 TUS (3.5–5h轉機) ＋租車</text>
+
+      <!-- Pin 5 -->
+      <circle cx="430" cy="335" r="7" fill="#9333ea" stroke="#fff" stroke-width="2"/>
+      <rect x="445" y="312" width="215" height="40" rx="6" fill="#ffffff" stroke="#9333ea" stroke-width="1.5"/>
+      <text x="453" y="329" fill="#7e22ce" font-size="11" font-weight="bold">5. Los Cabos, Mexico</text>
+      <text x="453" y="344" fill="#334155" font-size="10">SFO 直飛 SJD 3.25h ｜ 全包度假</text>
+
+      <!-- Legend -->
+      <rect x="640" y="18" width="200" height="58" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+      <line x1="652" y1="36" x2="682" y2="36" stroke="#1b4332" stroke-width="3"/>
+      <text x="690" y="40" fill="#334155" font-size="11">實線：可從 Fremont 直接自駕</text>
+      <line x1="652" y1="58" x2="682" y2="58" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="5,3"/>
+      <text x="690" y="62" fill="#334155" font-size="11">虛線：建議搭機前往</text>
+    </svg>
+  </div>
+
+  <!-- 五、橫向比較總表與預算試算 -->
+  <h2 id="comparison" class="section-title">五、多家庭橫向快速比較總表（4–5 天 / 4 晚基準）</h2>
+
+  <div class="calc-box">
+    <div>
+      <strong>💡 互動家庭人數切換（已精算對齊所有分項與總計）：</strong>
+      <div style="font-size:0.84rem; color:#334155; margin-top:0.2rem;">註：所有金額皆為大約估算區間，實際依訂房早鳥與航班時段浮動。</div>
+    </div>
+    <div class="calc-controls">
+      <button id="btn-4" class="active" onclick="setFamilySize(4)">標準一家四口（2 大 2 小）</button>
+      <button id="btn-3" onclick="setFamilySize(3)">一家三口（2 大 1 小）換算</button>
+      <button class="print-btn" onclick="window.print()">🖨️ 列印 / 另存 PDF</button>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:16%;">比較項目</th>
+          <th style="width:14%;">1A. Joshua Tree<br>(南加自駕)</th>
+          <th style="width:14%;">1B. Joshua Tree<br>(搭機＋租車)</th>
+          <th style="width:14%;">2. Pinnacles +<br>Carmel (自駕)</th>
+          <th style="width:14%;">3. Saguaro /<br>Tucson (搭機)</th>
+          <th style="width:14%;">4. Death Valley<br>(南線自駕)</th>
+          <th style="width:14%;">5. Los Cabos<br>(墨西哥直飛全包)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>綜合推薦度</strong></td>
+          <td>★★★★★ (5/5)</td>
+          <td>★★★★★ (5/5)</td>
+          <td>★★★★☆ (4.5/5)</td>
+          <td>★★★★☆ (4/5)</td>
+          <td>★★★☆☆ (3.5/5)</td>
+          <td>★★★★☆ (4.5/5)</td>
+        </tr>
+        <tr>
+          <td><strong>Fremont 交通</strong></td>
+          <td>自駕 7–7.5h<br>(~1,050 mi)</td>
+          <td>飛 PSP/ONT +<br>租車 15–60m</td>
+          <td>純自駕 1.5–2h<br>(~300 mi 最近)</td>
+          <td>飛 TUS (轉機<br>3.5–5h) + 租車</td>
+          <td>南線自駕 7.5–8h<br>(~1,100 mi)</td>
+          <td>SFO 直飛 SJD<br>3.25h (專車接送)</td>
+        </tr>
+        <tr>
+          <td><strong>三月日夜均溫</strong></td>
+          <td colspan="2">白天 66–74°F ｜ 夜晚 42–47°F（無暴風雪）</td>
+          <td>白天 60–72°F<br>夜晚 40–46°F</td>
+          <td>白天 72–79°F<br>夜晚 46–50°F</td>
+          <td>白天 75–85°F<br>夜晚 48–55°F</td>
+          <td>白天 78–82°F<br>夜晚 60–65°F</td>
+        </tr>
+        <tr>
+          <td><strong>泳池／滑水道</strong></td>
+          <td colspan="2">溫水加熱，中午至下午 (11:30–16:00) 可玩</td>
+          <td>內陸莊園恆溫泳池午後可游</td>
+          <td>最溫暖穩定，全天最適合戲水</td>
+          <td>天然 87°F 溫水泉池，非常舒服</td>
+          <td>海島溫暖氣候，全天可玩水</td>
+        </tr>
+        <tr>
+          <td><strong>不攀岩/鑽洞備案</strong></td>
+          <td colspan="2">仙人掌平坦棧道、沙漠動物園、高空纜車</td>
+          <td>看加州神鷲、水族館、海灘玩沙</td>
+          <td>景觀環線開車、航空館、沙漠館</td>
+          <td>下車即達沙丘滑沙、鹽灘、騎馬</td>
+          <td>出海賞鯨、看海獅、沙灘戲水</td>
+        </tr>
+        <tr>
+          <td><strong>大人放鬆娛樂</strong></td>
+          <td colspan="2">度假村滑水道、Spa、高爾夫、逛街</td>
+          <td>莊園品酒、海景 Spa、美食</td>
+          <td>沙漠度假村泳池、網球、高爾夫</td>
+          <td>天然溫水泉池、高爾夫、觀星</td>
+          <td>全包式三餐酒水、Kids Club 托育</td>
+        </tr>
+        <tr>
+          <td><strong>機票估算</strong></td>
+          <td>$0 (自駕)</td>
+          <td class="row-flight" data-f4="~$800–$1,400" data-f3="~$600–$1,050">~$800–$1,400</td>
+          <td>$0 (自駕)</td>
+          <td class="row-flight" data-f4="~$950–$1,800" data-f3="~$710–$1,350">~$950–$1,800</td>
+          <td>$0 (自駕)</td>
+          <td class="row-flight" data-f4="~$1,400–$2,400" data-f3="~$1,050–$1,800">~$1,400–$2,400</td>
+        </tr>
+        <tr>
+          <td><strong>租車＋油資 ($5/gal)</strong></td>
+          <td>油資 <strong>~$210</strong></td>
+          <td>租車+油 ~$350–$500</td>
+          <td>油資 <strong>~$60</strong></td>
+          <td>租車+油 ~$330–$480</td>
+          <td>油資 <strong>~$220</strong></td>
+          <td>機場專車 ~$120–$180</td>
+        </tr>
+        <tr>
+          <td><strong>住宿 (4 晚含稅)</strong></td>
+          <td>~$1,100–$2,200</td>
+          <td>~$1,100–$2,200</td>
+          <td>~$800–$3,800</td>
+          <td>~$850–$1,950</td>
+          <td>~$1,150–$2,700</td>
+          <td class="row-hotel" data-f4="~$2,400–$3,800 (全包)" data-f3="~$2,000–$3,300 (全包)">~$2,400–$3,800 (全包)</td>
+        </tr>
+        <tr>
+          <td><strong>餐飲與門票活動</strong></td>
+          <td class="row-food" data-f4="~$850–$1,150" data-f3="~$680–$920">~$850–$1,150</td>
+          <td class="row-food" data-f4="~$850–$1,150" data-f3="~$680–$920">~$850–$1,150</td>
+          <td class="row-food" data-f4="~$900–$1,250" data-f3="~$720–$1,000">~$900–$1,250</td>
+          <td class="row-food" data-f4="~$850–$1,150" data-f3="~$680–$920">~$850–$1,150</td>
+          <td class="row-food" data-f4="~$800–$1,050" data-f3="~$640–$840">~$800–$1,050</td>
+          <td class="row-food" data-f4="~$150–$350 (出海/小費)" data-f3="~$120–$280 (出海/小費)">~$150–$350 (出海/小費)</td>
+        </tr>
+        <tr style="background:#fef3c7;">
+          <td><strong id="total-label">【一家四口】預估總計</strong></td>
+          <td><strong class="row-total" data-f4="~$2,160–$3,560" data-f3="~$1,990–$3,330">~$2,160–$3,560</strong></td>
+          <td><strong class="row-total" data-f4="~$3,100–$5,250" data-f3="~$2,730–$4,670">~$3,100–$5,250</strong></td>
+          <td><strong class="row-total" data-f4="~$1,760–$5,110" data-f3="~$1,580–$4,860">~$1,760–$5,110</strong></td>
+          <td><strong class="row-total" data-f4="~$2,980–$5,380" data-f3="~$2,570–$4,700">~$2,980–$5,380</strong></td>
+          <td><strong class="row-total" data-f4="~$2,170–$3,970" data-f3="~$2,010–$3,760">~$2,170–$3,970</strong></td>
+          <td><strong class="row-total" data-f4="~$4,070–$6,730" data-f3="~$3,290–$5,560">~$4,070–$6,730</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note-text">
+    * 加總驗算說明：表中「預估總計」下限＝各分項下限總和；上限＝各分項上限總和（例如 1A 一家三口：$0 + $210 + $1,100 + $680 = $1,990；上限：$0 + $210 + $2,200 + $920 = $3,330）。
+  </div>
+
+</div>
+
+<footer>
+  2027 年春假多家庭旅遊規劃企劃書 ｜ 專為 Fremont 出發之 5 歲與 8 歲親子家庭團隊整理
+</footer>
+
+<script>
+function setFamilySize(size) {
+  document.getElementById('btn-4').classList.toggle('active', size === 4);
+  document.getElementById('btn-3').classList.toggle('active', size === 3);
+  document.getElementById('total-label').textContent = size === 4 ? '【一家四口】預估總計' : '【一家三口】預估總計';
+  const key = size === 4 ? 'f4' : 'f3';
+  document.querySelectorAll('[data-f4]').forEach(el => {
+    el.textContent = el.dataset[key];
+  });
+}
+</script>
+
+</body>
+</html>
